@@ -1,0 +1,17 @@
+/* basic styles for form fields */
+.field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 12px;
+}
+
+.label {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.input, select {
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
